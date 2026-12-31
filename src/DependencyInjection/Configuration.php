@@ -17,7 +17,7 @@ class Configuration implements ConfigurationInterface
             ->children()
                 ->scalarNode('url')->defaultValue(FredClient::DEFAULT_URL)->info('Its API.')->end()
                 ->scalarNode('api_key')->defaultValue('%env(default::FRED_API_KEY)%')->info('A free key, asked on fred.stlouisfed.org; empty, FRED reads Unconfigured.')->end()
-                ->scalarNode('user_agent')->defaultValue('wexample-symfony-remote-fred/1.0')->info('Who asks.')->end()
+                ->scalarNode('user_agent')->defaultValue('generic-research-client')->info('Who asks, as the source reads it.')->end()
             ->end()
             ->append(ClientOptionsConfigHelper::createNode(timeout: 60, retries: 3, retryDelay: 5));
 
