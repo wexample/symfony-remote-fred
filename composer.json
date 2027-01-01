@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-remote-fred",
   "description": "FRED, the St. Louis Fed's economic data, as a symfony-remote: the days a release — the inflation, the employment — came out and will come out",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "type": "library",
   "license": "MIT",
   "autoload": {
